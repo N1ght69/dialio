@@ -26,7 +26,6 @@ Dialio lets sales teams deploy an AI voice agent that makes outbound cold calls 
 - **Interest scoring** — 1–10 score per call based on conversation analysis
 - **Automated follow-up emails** — Claude drafts a personalised email, sent automatically via Gmail OAuth
 - **Multi-tenant SaaS** — each customer has their own agent, call history, and billing
-- **Admin panel** — platform stats, user management, GDPR erasure tool
 - **Stripe billing** — Starter (€49/mo), Pro (€149/mo), Agency (€499/mo)
 
 ---
@@ -90,7 +89,7 @@ Target customers: sales agencies, SaaS companies, and B2B businesses in Lithuani
 
 ## About
 
-Built by **Ignas** — a 16-year-old developer from Vilnius, Lithuania.
+Built by **Ignas** 
 
 - GitHub: https://github.com/N1ght69
 - Live platform: https://ai-call-agent-production-27dd.up.railway.app
